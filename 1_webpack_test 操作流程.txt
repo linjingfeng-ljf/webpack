@@ -1,0 +1,34 @@
+对应文件夹（ 1_webpack_test ）
+一、操作流程
+1、cmd，进入黑窗口，执行命令：
+     npm init
+     一直回车即可
+
+2、安装 webpack
+     npm i webpack webpack-cli --save-dev
+     npm i css-loader style-loader --save-dev（打包 .css 文件）
+     npm i html-webpack-plugin --save-dev（打包 .html 文件）
+
+3、在根目录新建文件 webpack.config.js 和 index.html，编写相关的打包代码
+
+4、在cmd黑窗口，直接运行 webpack --config webpack.config.js
+
+     或者在 package.json 文件中写入：
+     "build": "webpack --config webpack.config.js"
+     在cmd黑窗口，运行 npm run build
+
+5、生成打包文件夹 dist ，调用里面打包成功的文件，用浏览器打开
+
+6、常用文件：
+     操作：根目录的 index.html 和 webpack.config.js
+     查看：打包后的 dist 文件夹
+
+
+
+
+
+
+
+
+
+

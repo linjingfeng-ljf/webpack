@@ -1,0 +1,47 @@
+对应文件夹（ 2_webpack_project ）
+一、操作流程
+1、cmd，进入黑窗口，执行命令：
+     npm init
+     一直回车即可
+
+2、npm 安装
+     npm i webpack webpack-cli --save-dev（安装 webpack）
+     npm i css-loader style-loader --save-dev（打包 .css 文件）
+     npm i html-webpack-plugin --save-dev（打包 .html 文件）
+     npm i babel-loader @babel/core @babel/preset-env --save-dev（babel 插件，转换 .js 文件）
+     npm i postcss-loader postcss autoprefixer --save-dev（postcss 插件，处理特殊css，例如 flex布局）
+     npm i less less-loader --save-dev（打包 .less 文件）
+     npm i sass sass-loader webpack --save-dev（打包 .sass 文件 ）
+     npm i html-loader --save-dev（打包 .html 引入的模板）
+     npm i file-loader url-loader --save-dev（打包图片）
+     npm i image-webpack-loader --save-dev（压缩图片）
+
+3、安装不是必须的 npm 插件
+     npm i ejs-loader --save-dev（.ejs 模板）
+     
+4、在根目录新建以下文件，并编写相关的代码
+     index.html
+     webpack.config.js
+     postcss.config.js
+
+5、在cmd黑窗口，直接运行 webpack --config webpack.config.js --mode development
+
+     或者在 package.json 文件中写入：
+     "build-dev": "webpack --config webpack.config.js --mode development"
+     在cmd黑窗口，运行 npm run build-dev
+
+6、生成打包文件夹 dist ，调用里面打包成功的文件，用浏览器打开里面的 index.html
+
+7、常用文件：
+     操作：根目录的 webpack.config.js
+     查看：打包后的 dist 文件夹
+
+
+
+
+
+
+
+
+
+
